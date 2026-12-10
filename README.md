@@ -1,6 +1,6 @@
 # PSM-I
 
-PSM I 學習室 · 2026-12-09 更新
+[PSM I 學習室](https://bcjack0125.github.io/PSM-I/) · 2026-12-09 更新
 
 開啟 PSM-I互動學習室.html 即可使用。教材、練習、雙語全文、三份原 PDF 都可離線使用。
 
